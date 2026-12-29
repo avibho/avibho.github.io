@@ -146,7 +146,7 @@ const SITE = {
             {
               title: "Detecting sub-cm debris in LEO",
               where: "Planetary Surfaces and Spacecraft Laboratory, University of Maryland.\nPI: Dr. Christine Hartzell",
-              when: "2026 to present",
+              when: "2026 - present",
               text: "Debris smaller than a centimeter is difficult to track in low Earth orbit. This NASA Innovative Advanced Concepts (NIAC) funded project models how such debris interacts with precursor solitons, as a way to detect it. The aim is a CubeSat. I simulate the possible detection frameworks.",
               url: "",
               linkText: ""
@@ -154,7 +154,7 @@ const SITE = {
             {
               title: "Eccentric, precessing black hole mergers",
               where: "Argonne National Laboratory and NCSA Gravity Group.\nPI(s): Dr. Eliu Huerta, Dr. Roland Haas. Collaborator: Domenica Garzon",
-              when: "2023 to present",
+              when: "2023 - 2026",
               text: "Numerical relativity simulations of highly eccentric, spin-precessing binary black holes with the Einstein Toolkit, using initial data parameters from the effective-one-body model TEOBResumS. I build the simulation pipeline on Argonne's supercomputers, and contribute to the NCSA Gravity Group numerical relativity catalog on Delta.",
               url: "",
               linkText: ""
@@ -176,7 +176,7 @@ const SITE = {
             {
               title: "Using magnetic nanoparticles to mitigate biofilm on the ISS",
               where: "University of Vermont, NASA EPSCoR.\nPI: Dr. Appala Raju Badireddy",
-              when: "From 2023",
+              when: "2023-2026",
               text: "Ways to limit biofilm in wastewater treatment and in life support systems on the International Space Station, by moving superparamagnetic nanoparticles through hydrogel and simulated biofilm with alternating magnetic fields. Related work characterizes microplastics in water with dark-field hyperspectral imaging.",
               url: "",
               linkText: ""
@@ -184,7 +184,7 @@ const SITE = {
             {
               title: "Detecting uranium in drinking water",
               where: "Vermont Biomedical Research Network, Norwich University.\nPI: Dr. Sarah Gallant",
-              when: "2023 to 2025",
+              when: "2023 - 2025",
               text: "An affordable spectrophotometric test for uranium(VI), moving from organic solvents toward water-soluble ligands, and paired with an LED instrument that runs from a Raspberry Pi. Worked on pre-concentration methods using cloud point extraction protocol using PROM1, a ligand synthesized in the lab. In collaboration with MIT, under Dr. Seth Frisbie, on mass-producing printed-circuit-board spectrophotometers to detect radioactive and depleted heavy metals in water supply.",
               url: "https://doi.org/10.1371/journal.pone.0308516",
               linkText: "Read the paper"
