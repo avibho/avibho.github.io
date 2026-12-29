@@ -19,11 +19,20 @@ const ART = `<svg viewBox="0 0 60 80" aria-hidden="true"><defs>
   <path d="M30 54 31 60V73.5H29V60Z" fill="#fff" stroke="#39424c" stroke-width=".7" stroke-linejoin="round"/></svg>`;
 const pad = document.createElement("button");
 pad.type = "button"; pad.id = "shuttle"; pad.title = "Launch me"; pad.setAttribute("aria-label", "Fly the Space Shuttle around the page"); pad.innerHTML = ART;
+/* The tag under the Shuttle. To change the words, edit them here. It goes away after the first flight. */
+const TAG = matchMedia("(pointer:coarse)").matches ? "Tap me" : "Click me";
+const tag = document.createElement("span"); tag.className = "tag"; tag.textContent = TAG; tag.setAttribute("aria-hidden", "true"); pad.append(tag);
+const look = document.createElement("style");
+look.textContent = `#shuttle .tag{position:absolute;left:50%;top:calc(100% + 5px);transform:translateX(-50%);white-space:nowrap;font-size:10.5px;font-weight:700;line-height:1;padding:4px 5px;border-radius:3px;background:#eba36c;color:#1d130c}
+@media(prefers-reduced-motion:no-preference){#shuttle{animation:nudge 1.1s ease-in-out 2.5s 3}}
+#shuttle:hover{animation:none}
+@keyframes nudge{50%{translate:0 -6px}}`;
+document.head.append(look);
 document.body.append(pad);
 
 let flying = false;
 pad.onclick = () => {
-  if (flying) return; flying = true;
+  if (flying) return; flying = true; tag.remove(); pad.style.animation = "none";
   const W = document.documentElement.clientWidth, H = innerHeight, box = pad.getBoundingClientRect(), x0 = box.left + box.width / 2, y0 = box.top + box.height / 2;
   const sky = document.createElement("canvas"), d = Math.min(devicePixelRatio || 1, 2), g = sky.getContext("2d");
   sky.className = "sky"; sky.width = W * d; sky.height = H * d; g.scale(d, d);
