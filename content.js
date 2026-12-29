@@ -69,7 +69,7 @@ const SITE = {
               title: "",
               where: "",
               when: "",
-              text: "Primarily, my background is in Physics and Mathematics, with prior experience in high-performance computing for numerical relativity and cosmology applications, machine learning for astrophysics, environmental nanotechnology, and low cost instrument development (chemo-sensing) for measuring uranium in drinking water.",
+              text: "Primarily, my background is in Physics and Mathematics, with prior experience in high-performance computing for numerical relativity and cosmology applications, machine learning for astrophysics, environmental nanotechnology, and low-cost instrument development (chemo-sensing) for measuring uranium in drinking water.",
               url: "",
               linkText: ""
             }
@@ -161,7 +161,7 @@ const SITE = {
             },
             {
               title: "Developing Artificial Intelligence architectures to solve multi-disciplinary problems in STEM",
-              where: "Norwich University Artificial intelligence Center.\nPI: Dr. Ali Al Bataineh",
+              where: "Norwich University Artificial Intelligence Center.\nPI: Dr. Ali Al Bataineh",
               when: "2023-2026",
               text: "Over the course of three years, I led teams of student research fellows and AI center interns to assist research across departments ranging from criminal justice to engineering and cybersecurity by leveraging the data analysis techniques possible with Artificial Intelligence and Machine Learning. I onboarded the cohort, developed and instructed curriculum to bring them up to speed on AI/ML architectures from little programming experience, mentored them in research projects, and led weekly group meetings culminating with formal reports and presentations. I also presented to foreign military delegates, Senators Leahy and Welch, and other leaders, informing them of the capabilities of AI/ML leveraged in research at Norwich University.",
               url: "",
