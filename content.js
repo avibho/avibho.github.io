@@ -69,7 +69,7 @@ const SITE = {
               title: "",
               where: "",
               when: "",
-              text: "Primarily, my background is in Physics and Mathematics, with prior experience in high-performance computing for numerical relativity and cosmology applications, machine learning for astrophysics, environmental nanotechnology, and low-cost instrument development (chemo-sensing) for measuring uranium in drinking water.",
+              text: "Primarily, my background is in Physics and Mathematics, with prior experience in high-performance computing for numerical relativity and cosmology applications, machine learning for astrophysics, environmental nanotechnology, and low cost instrument development (chemo-sensing) for measuring uranium in drinking water.",
               url: "",
               linkText: ""
             }
